@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TraverseScripts/TraverseScripts.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TraverseScripts.Tests/TraverseScripts.Tests.csproj" />
+  </Folder>
+</Solution>

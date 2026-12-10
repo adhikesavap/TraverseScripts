@@ -1,0 +1,12 @@
+# Orders module - a sample module list for samples/releases
+# One stored procedure name per line. Lines starting with # are ignored.
+# The schema is optional: GetOrders, dbo.GetOrders and [dbo].[GetOrders] all match.
+GetOrders
+SaveOrder
+GetCustomer
+
+# Defined only outside the release folders (found in the Supplemental pass)
+Reports.GetReportsQueue
+
+# Not defined anywhere: reported as missing
+NoSuchProcedure

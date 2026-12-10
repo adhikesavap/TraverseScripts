@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Generated extracts and bundles - regenerate with `dotnet run`, don't commit.
+Output/
+out/
+
+# Deployment logs and anything that could hold a connection detail.
+deploy.log
+*.secret
+.env
